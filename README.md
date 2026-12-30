@@ -1,4 +1,4 @@
-# Local-First Multi-Agent Code & Data Sandbox
+# Local-First Agent Code & Data Sandbox
 
 An autonomous coding and data-analysis agent that runs completely offline on local consumer hardware (tested on an **RTX 5060, 8 GB VRAM**) with zero external API costs, executing untrusted LLM-generated Python inside locked-down, ephemeral Docker containers.
 
